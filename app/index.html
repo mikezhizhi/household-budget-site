@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nest Egg — Household Budget Planner</title>
+<meta name="description" content="A household budget planner: plan the month, track every expense, save for goals and never miss a bill. Works entirely in your browser.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/"><span class="brand-mark">◉</span> Nest Egg</a>
+  <nav aria-label="Sections">
+    <a href="#/">Overview</a>
+    <a href="#/planner">Budget planner</a>
+    <a href="#/expenses">Expenses</a>
+    <a href="#/goals">Savings goals</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/guides">Guides</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site-footer">
+  <p><strong>Nest Egg</strong> — a household budget planner. Your plan, expenses and goals
+  are stored only in this browser and never sent anywhere. The Rivera household
+  is a worked example for November 2026; make it yours.</p>
+  <p class="fine">Built as plain static files · no accounts · no tracking · no network requests.</p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
